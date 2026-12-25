@@ -12,6 +12,35 @@
       "conditions": [
         {
           "condition": "minecraft:survives_explosion"
+        },
+        {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "minecraft:any_of",
+            "terms": [
+              {
+                "condition": "minecraft:block_state_property",
+                "block": "factory_blocks:medium_fan",
+                "properties": {
+                  "part": "2"
+                }
+              },
+              {
+                "condition": "minecraft:block_state_property",
+                "block": "factory_blocks:medium_fan",
+                "properties": {
+                  "part": "3"
+                }
+              },
+              {
+                "condition": "minecraft:block_state_property",
+                "block": "factory_blocks:medium_fan",
+                "properties": {
+                  "part": "4"
+                }
+              }
+            ]
+          }
         }
       ]
     }

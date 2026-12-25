@@ -24,11 +24,6 @@ public class BaseFanBlock extends BaseFactoryBlock
 
     @Override
     public BlockState getPlacementState(ItemPlacementContext ctx) {
-        try {
-            return this.getDefaultState().with(Properties.HORIZONTAL_FACING, ctx.getPlayerLookDirection().getOpposite());
-        } catch (Exception e) {
-            // idk why this happens gg
-            return this.getDefaultState();
-        }
+        return this.getDefaultState().with(Properties.HORIZONTAL_FACING, ctx.getHorizontalPlayerFacing().getOpposite());
     }
 }
