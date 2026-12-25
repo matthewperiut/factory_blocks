@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.periut.factoryblocks.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["GiantBlockModelMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "tag": "factory_blocks:factory"
+  },
+  "result": "factory_blocks:exhaust",
+  "count": 1
+}

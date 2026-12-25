@@ -23,7 +23,7 @@ side = "BOTH"
 [[dependencies.factory_blocks]]
 modId = "minecraft"
 mandatory = true
-versionRange = "[1.20,1.20.2]"
+versionRange = "[1.20,1.20.1]"
 ordering = "NONE"
 side = "BOTH"
 
@@ -33,3 +33,10 @@ mandatory = true
 versionRange = "[0,)"
 ordering = "AFTER"
 side = "BOTH"
+
+[[dependencies.factory_blocks]]
+modId = "athena"
+mandatory = false
+versionRange = "[0,)"
+ordering = "NONE"
+side = "CLIENT"

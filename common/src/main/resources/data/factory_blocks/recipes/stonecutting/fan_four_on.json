@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "tag": "factory_blocks:factory"
+  },
+  "result": "factory_blocks:fan_four_on",
+  "count": 1
+}

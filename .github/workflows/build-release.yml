@@ -61,8 +61,10 @@ jobs:
             fabric-api(required)
             architectury-api(required)
             chisel-reborn(required)
-
-          game-version-filter: releases # Defaults to selecting the latest compatible version of Minecraft, using the tag from the fabric.mod.json
+            athena-ctm(required){modrinth:b1ZV3DIJ}{curseforge:841890}
+          game-versions: |
+            1.20
+            1.20.1
 
       - name: Upload forge artifacts
         uses: Kir-Antipov/mc-publish@v3.3
@@ -89,5 +91,7 @@ jobs:
           dependencies: |
             architectury-api(required)
             chisel-reborn(required)
-
-          game-version-filter: releases # Defaults to selecting the latest compatible version of Minecraft, using the tag from the fabric.mod.json
+            athena-ctm(required){modrinth:b1ZV3DIJ}{curseforge:841890}
+          game-versions: |
+            1.20
+            1.20.1

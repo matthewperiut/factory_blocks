@@ -1,4 +1,20 @@
 {
-  "type":"chipped:mason_table",
-  "tags":["factory_blocks:factory"]
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "chipped"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "chipped"
+    }
+  ],
+  "type": "chipped:mason_table",
+  "tags": [
+    "factory_blocks:factory"
+  ]
 }

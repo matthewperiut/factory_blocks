@@ -4,6 +4,7 @@ plugins {
 
 loom {
     forge {
+        mixinConfig "factory_blocks.mixins.json"
     }
 }
 
@@ -30,6 +31,7 @@ configurations {
 }
 
 dependencies {
+    modLocalRuntime "maven.modrinth:athena-ctm:DULOQFj7"
     forge "net.minecraftforge:forge:$rootProject.forge_version"
     modApi "dev.architectury:architectury-forge:${rootProject.architectury_version}"
 

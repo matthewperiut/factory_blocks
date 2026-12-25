@@ -34,7 +34,11 @@ subprojects {
 
     repositories {
         maven { url = "https://maven.terraformersmc.com/" }
-        maven { url "https://maven.periut.com/" }
+        maven {
+            name = "Modrinth"
+            url = "https://api.modrinth.com/maven"
+            content { includeGroup "maven.modrinth" }
+        }
     }
 
     dependencies {
@@ -42,8 +46,10 @@ subprojects {
         mappings loom.layered {
             it.mappings("net.fabricmc:yarn:$rootProject.yarn_mappings:v2")
         }
-        modImplementation "com.periut.cryonicconfig:cryonicconfig-${project.name}:1.0.0+mc${project.minecraft_version}"
-        modImplementation "com.periut.chisel:chisel-${project.name}:2.0.0+mc${project.minecraft_version}"
+        // The common module only compiles against these (intermediary fabric jars).
+        def loader = project.name == "common" ? "fabric" : project.name
+        modImplementation "maven.modrinth:chisel-reborn:${loader}-1.20.1-2.0.1"
+        modImplementation "maven.modrinth:cryonicconfig:${loader}-1.20.1-1.0.1"
     }
 
     java {
