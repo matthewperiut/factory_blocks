@@ -2,21 +2,17 @@
 	"schemaVersion": 1,
 	"id": "factory_blocks",
 	"version": "${version}",
-
 	"name": "Factory Blocks Mod",
 	"description": "Adds Factory Blocks to Chisel Reborn or Chipped",
 	"authors": [
 		"slaincow"
 	],
-	"contact":
-	{
+	"contact": {
 		"sources": "https://github.com/matthewperiut/factory_blocks",
 		"issues": "https://github.com/matthewperiut/factory_blocks/issues"
 	},
-
 	"license": "MIT",
 	"icon": "assets/factory_blocks/icon.png",
-
 	"environment": "*",
 	"entrypoints": {
 		"main": [
@@ -25,8 +21,17 @@
 	},
 	"depends": {
 		"fabricloader": ">=0.15.10",
-		"minecraft": ">=26.3",
+		"minecraft": ">=26.3 <26.4",
 		"fabric-api": "*",
 		"java": ">=25"
-	}
+	},
+	"recommends": {
+		"athena": "*"
+	},
+	"suggests": {
+		"chisel": "*"
+	},
+	"mixins": [
+		"factory_blocks.mixins.json"
+	]
 }

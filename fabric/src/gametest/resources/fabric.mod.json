@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "factory_blocks-gametest",
+  "version": "1",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": ["com.periut.factoryblocks.gametest.FactoryGameTest"],
+    "fabric-client-gametest": ["com.periut.factoryblocks.gametest.FactoryClientGameTest"]
+  }
+}

@@ -1,16 +1,64 @@
 {
   "variants": {
-    "facing=north": {
+    "facing=north,part=0": {
       "model": "factory_blocks:block/medium_fan_ns"
     },
-    "facing=south": {
+    "facing=north,part=1": {
       "model": "factory_blocks:block/medium_fan_ns"
     },
-    "facing=west": {
+    "facing=north,part=2": {
+      "model": "factory_blocks:block/medium_fan_part"
+    },
+    "facing=north,part=3": {
+      "model": "factory_blocks:block/medium_fan_part"
+    },
+    "facing=north,part=4": {
+      "model": "factory_blocks:block/medium_fan_part"
+    },
+    "facing=south,part=0": {
+      "model": "factory_blocks:block/medium_fan_ns"
+    },
+    "facing=south,part=1": {
+      "model": "factory_blocks:block/medium_fan_ns"
+    },
+    "facing=south,part=2": {
+      "model": "factory_blocks:block/medium_fan_part"
+    },
+    "facing=south,part=3": {
+      "model": "factory_blocks:block/medium_fan_part"
+    },
+    "facing=south,part=4": {
+      "model": "factory_blocks:block/medium_fan_part"
+    },
+    "facing=west,part=0": {
       "model": "factory_blocks:block/medium_fan_ew"
     },
-    "facing=east": {
+    "facing=west,part=1": {
       "model": "factory_blocks:block/medium_fan_ew"
+    },
+    "facing=west,part=2": {
+      "model": "factory_blocks:block/medium_fan_part"
+    },
+    "facing=west,part=3": {
+      "model": "factory_blocks:block/medium_fan_part"
+    },
+    "facing=west,part=4": {
+      "model": "factory_blocks:block/medium_fan_part"
+    },
+    "facing=east,part=0": {
+      "model": "factory_blocks:block/medium_fan_ew"
+    },
+    "facing=east,part=1": {
+      "model": "factory_blocks:block/medium_fan_ew"
+    },
+    "facing=east,part=2": {
+      "model": "factory_blocks:block/medium_fan_part"
+    },
+    "facing=east,part=3": {
+      "model": "factory_blocks:block/medium_fan_part"
+    },
+    "facing=east,part=4": {
+      "model": "factory_blocks:block/medium_fan_part"
     }
   }
 }

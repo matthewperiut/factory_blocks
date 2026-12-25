@@ -30,6 +30,9 @@ neoForge {
 dependencies {
     implementation "maven.modrinth:cryonicconfig:neoforge-${rootProject.minecraft_version}-${rootProject.cryonic_version}"
     implementation "maven.modrinth:chisel-reborn:neoforge-${rootProject.minecraft_version}-${rootProject.chisel_version}"
+    // Athena draws the connected textures; compile-only for the giant pattern mixin, not bundled.
+    compileOnly "maven.modrinth:athena-ctm:${rootProject.athena_neoforge_id}"
+    runtimeOnly "maven.modrinth:athena-ctm:${rootProject.athena_neoforge_id}"
 }
 
 // Share the loader-agnostic 'common' source.

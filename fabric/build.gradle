@@ -20,6 +20,15 @@ loom {
     }
 }
 
+fabricApi {
+    // ./gradlew :fabric:runGameTest (fans, drops, recipes) and :fabric:runClientGameTest (screenshots)
+    configureTests {
+        createSourceSet = true
+        modId = 'factory_blocks-gametest'
+        eula = true
+    }
+}
+
 repositories {
     mavenLocal()
     maven {
@@ -37,6 +46,9 @@ dependencies {
     implementation "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_api_version}"
     implementation "maven.modrinth:cryonicconfig:fabric-${rootProject.minecraft_version}-${rootProject.cryonic_version}"
     implementation "maven.modrinth:chisel-reborn:fabric-${rootProject.minecraft_version}-${rootProject.chisel_version}"
+    // Athena draws the connected textures; compile-only for the giant pattern mixin, not bundled.
+    compileOnly "maven.modrinth:athena-ctm:${rootProject.athena_fabric_id}"
+    runtimeOnly "maven.modrinth:athena-ctm:${rootProject.athena_fabric_id}"
 }
 
 // Share the loader-agnostic 'common' source.

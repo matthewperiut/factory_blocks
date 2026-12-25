@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "#factory_blocks:factory",
+  "result": {
+    "id": "factory_blocks:wgpanel",
+    "count": 1
+  }
+}
