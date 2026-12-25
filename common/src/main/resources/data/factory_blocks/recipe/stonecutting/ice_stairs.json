@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:ice",
+  "result": {
+    "id": "factory_blocks:ice_stairs",
+    "count": 1
+  }
+}

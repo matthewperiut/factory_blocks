@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "factory_blocks:block/small_pipes_stairs"
+  }
+}

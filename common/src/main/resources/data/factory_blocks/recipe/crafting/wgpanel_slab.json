@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "factory_blocks:wgpanel"
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "factory_blocks:wgpanel_slab",
+    "count": 6
+  }
+}

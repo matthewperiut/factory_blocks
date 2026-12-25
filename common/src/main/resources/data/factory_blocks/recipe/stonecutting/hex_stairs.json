@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:hex",
+  "result": {
+    "id": "factory_blocks:hex_stairs",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:gvent",
+  "result": {
+    "id": "factory_blocks:gvent_stairs",
+    "count": 1
+  }
+}

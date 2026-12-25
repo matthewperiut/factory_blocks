@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:metalbox",
+  "result": {
+    "id": "factory_blocks:metalbox_slab",
+    "count": 2
+  }
+}

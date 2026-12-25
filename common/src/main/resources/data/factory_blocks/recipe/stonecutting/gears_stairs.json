@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:gears",
+  "result": {
+    "id": "factory_blocks:gears_stairs",
+    "count": 1
+  }
+}

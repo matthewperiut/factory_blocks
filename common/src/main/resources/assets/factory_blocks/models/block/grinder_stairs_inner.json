@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "factory_blocks:block/grinder",
+    "side": "factory_blocks:block/grinder",
+    "top": "factory_blocks:block/grinder"
+  }
+}

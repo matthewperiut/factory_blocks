@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "factory_blocks:block/small_pipes",
+    "side": "factory_blocks:block/small_pipes",
+    "top": "factory_blocks:block/small_pipes"
+  }
+}

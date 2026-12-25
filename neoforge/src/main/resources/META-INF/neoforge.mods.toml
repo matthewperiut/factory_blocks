@@ -1,7 +1,7 @@
 modLoader="javafml" #mandatory
 loaderVersion="[2,)" #mandatory
 license="MIT"
-issueTrackerURL = "https://github.com/matthewperiut/Chisel-Reborn/issues"
+issueTrackerURL = "https://github.com/matthewperiut/factory_blocks/issues"
 
 [[mods]]
 modId = "factory_blocks"
@@ -11,14 +11,23 @@ authors = "slaincow"
 description = '''
 Adds Factory Blocks to Chisel Reborn or Chipped
 '''
-logoFile = "assets/factory_blocks/icon.png"
+iconFile = "assets/factory_blocks/icon.png"
 
 [[dependencies.factory_blocks]]
 modId="minecraft"
 type="required"
-versionRange="[26.3,)"
+versionRange="[26.4,26.5)"
 
 [[dependencies.factory_blocks]]
 modId="neoforge"
 type="required"
 versionRange="[0,)"
+
+[[dependencies.factory_blocks]]
+modId="athena"
+type="optional"
+versionRange="[0,)"
+side="CLIENT"
+
+[[mixins]]
+config = "factory_blocks.mixins.json"

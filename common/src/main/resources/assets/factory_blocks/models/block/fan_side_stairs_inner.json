@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "factory_blocks:block/fan/side",
+    "side": "factory_blocks:block/fan/side",
+    "top": "factory_blocks:block/fan/side"
+  }
+}

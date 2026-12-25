@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "factory_blocks:block/large_pipes_slab"
+    },
+    "type=top": {
+      "model": "factory_blocks:block/large_pipes_slab_top"
+    },
+    "type=double": {
+      "model": "factory_blocks:block/large_pipes_slab_double"
+    }
+  }
+}

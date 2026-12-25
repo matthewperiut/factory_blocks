@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "factory_blocks:rust"
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "factory_blocks:rust_slab",
+    "count": 6
+  }
+}

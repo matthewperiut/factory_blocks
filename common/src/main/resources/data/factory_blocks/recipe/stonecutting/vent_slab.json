@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:vent",
+  "result": {
+    "id": "factory_blocks:vent_slab",
+    "count": 2
+  }
+}

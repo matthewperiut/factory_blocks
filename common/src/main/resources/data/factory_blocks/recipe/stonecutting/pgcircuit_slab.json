@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:pgcircuit",
+  "result": {
+    "id": "factory_blocks:pgcircuit_slab",
+    "count": 2
+  }
+}

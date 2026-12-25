@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:insulation",
+  "result": {
+    "id": "factory_blocks:insulation_slab",
+    "count": 2
+  }
+}

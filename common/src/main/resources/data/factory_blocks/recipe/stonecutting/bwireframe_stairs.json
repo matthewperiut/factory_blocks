@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:bwireframe",
+  "result": {
+    "id": "factory_blocks:bwireframe_stairs",
+    "count": 1
+  }
+}

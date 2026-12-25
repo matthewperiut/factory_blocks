@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:engineer",
+  "result": {
+    "id": "factory_blocks:engineer_slab",
+    "count": 2
+  }
+}

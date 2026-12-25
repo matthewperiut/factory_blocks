@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:old_vents",
+  "result": {
+    "id": "factory_blocks:old_vents_stairs",
+    "count": 1
+  }
+}

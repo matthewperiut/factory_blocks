@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:vrust",
+  "result": {
+    "id": "factory_blocks:vrust_slab",
+    "count": 2
+  }
+}

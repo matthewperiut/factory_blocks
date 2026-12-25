@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:bwireframe",
+  "result": {
+    "id": "factory_blocks:bwireframe_slab",
+    "count": 2
+  }
+}

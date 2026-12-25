@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "factory_blocks:gvent"
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "factory_blocks:gvent_slab",
+    "count": 6
+  }
+}

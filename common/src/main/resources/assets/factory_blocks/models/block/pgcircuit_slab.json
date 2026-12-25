@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "factory_blocks:block/pgcircuit",
+    "side": "factory_blocks:block/pgcircuit",
+    "top": "factory_blocks:block/pgcircuit"
+  }
+}

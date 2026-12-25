@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:small_pipes",
+  "result": {
+    "id": "factory_blocks:small_pipes_stairs",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "factory_blocks:block/hazardo",
+    "side": "factory_blocks:block/hazardo",
+    "top": "factory_blocks:block/hazardo"
+  }
+}

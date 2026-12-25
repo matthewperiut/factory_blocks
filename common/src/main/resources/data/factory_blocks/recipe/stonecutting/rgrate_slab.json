@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:rgrate",
+  "result": {
+    "id": "factory_blocks:rgrate_slab",
+    "count": 2
+  }
+}

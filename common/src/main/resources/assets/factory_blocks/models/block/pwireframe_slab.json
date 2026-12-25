@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "factory_blocks:block/pwireframe",
+    "side": "factory_blocks:block/pwireframe",
+    "top": "factory_blocks:block/pwireframe"
+  }
+}

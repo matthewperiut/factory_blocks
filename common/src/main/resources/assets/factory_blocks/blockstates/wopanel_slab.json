@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "factory_blocks:block/wopanel_slab"
+    },
+    "type=top": {
+      "model": "factory_blocks:block/wopanel_slab_top"
+    },
+    "type=double": {
+      "model": "factory_blocks:block/wopanel_slab_double"
+    }
+  }
+}

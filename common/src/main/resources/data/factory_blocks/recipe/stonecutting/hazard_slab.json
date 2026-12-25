@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:hazard",
+  "result": {
+    "id": "factory_blocks:hazard_slab",
+    "count": 2
+  }
+}

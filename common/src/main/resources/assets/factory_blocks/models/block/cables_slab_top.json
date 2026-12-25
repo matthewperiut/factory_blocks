@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "factory_blocks:block/cables",
+    "side": "factory_blocks:block/cables",
+    "top": "factory_blocks:block/cables"
+  }
+}

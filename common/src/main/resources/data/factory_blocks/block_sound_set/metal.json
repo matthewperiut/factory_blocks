@@ -1,0 +1,17 @@
+{
+  "break_sound": {
+    "sound_id": "factory_blocks:metal_sound"
+  },
+  "fall_sound": {
+    "sound_id": "factory_blocks:metal_sound"
+  },
+  "hit_sound": {
+    "sound_id": "factory_blocks:metal_sound"
+  },
+  "place_sound": {
+    "sound_id": "factory_blocks:metal_sound"
+  },
+  "step_sound": {
+    "sound_id": "factory_blocks:metal_sound"
+  }
+}

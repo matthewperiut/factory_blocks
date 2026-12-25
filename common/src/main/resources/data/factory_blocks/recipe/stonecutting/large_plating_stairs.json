@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:large_plating",
+  "result": {
+    "id": "factory_blocks:large_plating_stairs",
+    "count": 1
+  }
+}

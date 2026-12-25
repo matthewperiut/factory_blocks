@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:rusty_scaffold",
+  "result": {
+    "id": "factory_blocks:rusty_scaffold_slab",
+    "count": 2
+  }
+}

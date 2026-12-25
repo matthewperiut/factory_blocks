@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "factory_blocks:piping"
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "factory_blocks:piping_slab",
+    "count": 6
+  }
+}

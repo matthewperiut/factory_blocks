@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:wopanel",
+  "result": {
+    "id": "factory_blocks:wopanel_slab",
+    "count": 2
+  }
+}

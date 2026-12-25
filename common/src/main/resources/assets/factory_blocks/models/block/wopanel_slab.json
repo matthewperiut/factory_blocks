@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "factory_blocks:block/wopanel",
+    "side": "factory_blocks:block/wopanel",
+    "top": "factory_blocks:block/wopanel"
+  }
+}

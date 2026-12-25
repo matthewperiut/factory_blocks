@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "factory_blocks:exhaust"
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "factory_blocks:exhaust_slab",
+    "count": 6
+  }
+}

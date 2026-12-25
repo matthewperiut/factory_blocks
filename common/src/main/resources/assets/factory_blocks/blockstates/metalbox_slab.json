@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "factory_blocks:block/metalbox_slab"
+    },
+    "type=top": {
+      "model": "factory_blocks:block/metalbox_slab_top"
+    },
+    "type=double": {
+      "model": "factory_blocks:block/metalbox_slab_double"
+    }
+  }
+}

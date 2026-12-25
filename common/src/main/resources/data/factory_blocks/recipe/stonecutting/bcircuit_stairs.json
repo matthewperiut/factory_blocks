@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:bcircuit",
+  "result": {
+    "id": "factory_blocks:bcircuit_stairs",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "factory_blocks:block/old_vents",
+    "side": "factory_blocks:block/old_vents",
+    "top": "factory_blocks:block/old_vents"
+  }
+}

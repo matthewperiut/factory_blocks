@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "factory_blocks:block/rust",
+    "side": "factory_blocks:block/rust",
+    "top": "factory_blocks:block/rust"
+  }
+}

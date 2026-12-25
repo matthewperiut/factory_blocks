@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:caution",
+  "result": {
+    "id": "factory_blocks:caution_slab",
+    "count": 2
+  }
+}

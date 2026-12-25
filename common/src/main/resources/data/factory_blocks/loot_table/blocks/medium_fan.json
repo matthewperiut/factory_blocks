@@ -3,15 +3,47 @@
   "pools": [
     {
       "rolls": 1,
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:inverted",
+            "term": {
+              "type": "minecraft:any_of",
+              "terms": [
+                {
+                  "type": "minecraft:match_block",
+                  "blocks": "factory_blocks:medium_fan",
+                  "state": {
+                    "part": "2"
+                  }
+                },
+                {
+                  "type": "minecraft:match_block",
+                  "blocks": "factory_blocks:medium_fan",
+                  "state": {
+                    "part": "3"
+                  }
+                },
+                {
+                  "type": "minecraft:match_block",
+                  "blocks": "factory_blocks:medium_fan",
+                  "state": {
+                    "part": "4"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
       "entries": [
         {
           "type": "minecraft:item",
           "name": "factory_blocks:medium_fan"
-        }
-      ],
-      "conditions": [
-        {
-          "condition": "minecraft:survives_explosion"
         }
       ]
     }

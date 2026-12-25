@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "factory_blocks:block/large_plating",
+    "side": "factory_blocks:block/large_plating",
+    "top": "factory_blocks:block/large_plating"
+  }
+}

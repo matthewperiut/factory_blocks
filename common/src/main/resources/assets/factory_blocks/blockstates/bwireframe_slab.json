@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "factory_blocks:block/bwireframe_slab"
+    },
+    "type=top": {
+      "model": "factory_blocks:block/bwireframe_slab_top"
+    },
+    "type=double": {
+      "model": "factory_blocks:block/bwireframe_slab_double"
+    }
+  }
+}

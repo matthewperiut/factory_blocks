@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "factory_blocks:block/exhaust",
+    "side": "factory_blocks:block/exhaust",
+    "top": "factory_blocks:block/exhaust"
+  }
+}

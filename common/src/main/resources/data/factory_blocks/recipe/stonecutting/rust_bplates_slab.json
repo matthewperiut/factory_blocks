@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "factory_blocks:rust_bplates",
+  "result": {
+    "id": "factory_blocks:rust_bplates_slab",
+    "count": 2
+  }
+}

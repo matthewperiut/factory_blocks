@@ -6,6 +6,8 @@ import com.periut.factoryblocks.block.fan.MediumFanBlock;
 import com.periut.factoryblocks.block.fan.RedstoneFanBlock;
 import com.periut.factoryblocks.platform.RegistryHelper;
 import java.util.ArrayList;
+import java.util.List;
+import java.util.function.Function;
 import java.util.function.Supplier;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
@@ -13,9 +15,13 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.SlabBlock;
+import net.minecraft.world.level.block.StairBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.material.PushReaction;
 
 import static com.periut.factoryblocks.FactoryBlocksMod.MODID;
+import static com.periut.factoryblocks.FactorySound.FACTORY_BLOCKS;
 
 public class RegisterBlocks
 {
@@ -32,6 +38,7 @@ public class RegisterBlocks
     }
 
     public static ArrayList<Supplier<Item>> itemSuppliers = new ArrayList<>();
+    private static final List<Supplier<Item>> shapeSuppliers = new ArrayList<>();
 
     private static void addFactoryBlock(String nameID, Type type, boolean include)
     {
@@ -45,15 +52,37 @@ public class RegisterBlocks
             default -> blockSupplier = RegistryHelper.registerBlock(blockID, blockKey, () -> new BaseFactoryBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).setId(blockKey)));
             case baseFan -> blockSupplier = RegistryHelper.registerBlock(blockID, blockKey, () -> new BaseFanBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).setId(blockKey)));
             case redFan -> blockSupplier = RegistryHelper.registerBlock(blockID, blockKey, () -> new RedstoneFanBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).setId(blockKey)));
-            case mediumFan -> blockSupplier = RegistryHelper.registerBlock(blockID, blockKey, () -> new MediumFanBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).setId(blockKey)));
+            case mediumFan -> blockSupplier = RegistryHelper.registerBlock(blockID, blockKey, () -> new MediumFanBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion().pushReaction(PushReaction.IMMOVEABLE).setId(blockKey)));
         }
 
         Supplier<Item> itemSupplier = RegistryHelper.registerItem(blockID, itemKey, () -> new TooltipBlockItem(blockSupplier.get(), new Item.Properties().setId(itemKey), nameID + ".tooltip"));
         itemSuppliers.add(itemSupplier);
+        if (type == Type.base) {
+            addShapes(nameID, blockSupplier);
+        }
+    }
+
+    /** Stairs and slabs. Kept out of itemSuppliers so they stay out of the chisel group. */
+    private static void addShapes(String nameID, Supplier<Block> base)
+    {
+        addShape(nameID + "_stairs", nameID, properties -> new StairBlock(base.get().defaultBlockState(), properties) {});
+        addShape(nameID + "_slab", nameID, SlabBlock::new);
+    }
+
+    private static void addShape(String id, String tooltip, Function<BlockBehaviour.Properties, Block> factory)
+    {
+        Identifier blockID = Identifier.fromNamespaceAndPath(MODID, id);
+        ResourceKey<Block> blockKey = ResourceKey.create(Registries.BLOCK, blockID);
+        ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, blockID);
+        Supplier<Block> block = RegistryHelper.registerBlock(blockID, blockKey, () -> factory.apply(
+                BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(2.0f).sound(FACTORY_BLOCKS).setId(blockKey)));
+        shapeSuppliers.add(RegistryHelper.registerItem(blockID, itemKey, () -> new TooltipBlockItem(block.get(), new Item.Properties().setId(itemKey), tooltip + ".tooltip")));
     }
 
     public static void registerItemGroups() {
-        for (Supplier<Item> itemSupplier : itemSuppliers) {
+        List<Supplier<Item>> all = new ArrayList<>(itemSuppliers);
+        all.addAll(shapeSuppliers);
+        for (Supplier<Item> itemSupplier : all) {
             RegistryHelper.addToItemGroup(ResourceKey.create(Registries.CREATIVE_MODE_TAB, Identifier.withDefaultNamespace("building_blocks")), itemSupplier.get());
         }
     }

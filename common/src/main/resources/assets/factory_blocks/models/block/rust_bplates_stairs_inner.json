@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "factory_blocks:block/rust_bplates",
+    "side": "factory_blocks:block/rust_bplates",
+    "top": "factory_blocks:block/rust_bplates"
+  }
+}
