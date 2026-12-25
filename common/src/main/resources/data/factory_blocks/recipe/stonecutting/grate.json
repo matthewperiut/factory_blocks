@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "tag": "factory_blocks:factory"
+  },
+  "result": {
+    "id": "factory_blocks:grate",
+    "count": 1
+  }
+}
