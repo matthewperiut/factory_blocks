@@ -2,12 +2,14 @@ package com.periut.factoryblocks.block.fan;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
+import net.minecraft.world.level.redstone.Orientation;
 
 public class RedstoneFanBlock extends BaseFanBlock
 {
@@ -19,18 +21,18 @@ public class RedstoneFanBlock extends BaseFanBlock
         registerDefaultState(this.stateDefinition.any().setValue(BlockStateProperties.HORIZONTAL_FACING, Direction.EAST).setValue(ON, false));
     }
 
-    public void neighborUpdate(BlockState state, Level world, BlockPos pos, Block sourceBlock, BlockPos sourcePos, boolean notify)
+    @Override
+    public BlockState getStateForPlacement(BlockPlaceContext ctx) {
+        return super.getStateForPlacement(ctx).setValue(ON, ctx.getLevel().hasNeighborSignal(ctx.getClickedPos()));
+    }
+
+    @Override
+    protected void neighborChanged(BlockState state, Level level, BlockPos pos, Block block, Orientation orientation, boolean movedByPiston)
     {
-        if (!world.isClientSide())
+        boolean powered = level.hasNeighborSignal(pos);
+        if (!level.isClientSide() && state.getValue(ON) != powered)
         {
-            if (world.hasNeighborSignal(pos))
-            {
-                world.setBlockAndUpdate(pos, state.setValue(ON, true));
-            }
-            else
-            {
-                world.setBlockAndUpdate(pos, state.setValue(ON, false));
-            }
+            level.setBlockAndUpdate(pos, state.setValue(ON, powered));
         }
     }
 
